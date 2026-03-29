@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body), sans-serif;
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.88), rgba(248, 250, 252, 0.94)),
+    url("/stadium-lines.svg");
+  background-size: 1600px auto;
+  background-position: center top;
+  background-repeat: no-repeat;
+  color: #0f172a;
+  background-attachment: fixed;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -0.04em;
+}
+
+::selection {
+  background: rgba(220, 38, 38, 0.16);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at top left, rgba(220, 38, 38, 0.06), transparent 18%),
+    radial-gradient(circle at right bottom, rgba(15, 23, 42, 0.05), transparent 24%);
+  opacity: 1;
+}
