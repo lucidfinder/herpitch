@@ -74,12 +74,14 @@ export function PlayerFilters({
       className="grid gap-3 rounded-3xl border border-line bg-white p-4 shadow-card md:grid-cols-[1.5fr_1fr_1fr_1fr_auto_auto]"
     >
       <input
+        suppressHydrationWarning
         value={search}
         onChange={(event) => setSearch(event.target.value)}
         placeholder="Search by player name"
         className="h-11 rounded-2xl border border-transparent bg-field px-4 text-sm text-ink outline-none transition focus:border-accent"
       />
       <select
+        suppressHydrationWarning
         value={club}
         onChange={(event) => setClub(event.target.value)}
         className="h-11 rounded-2xl border border-transparent bg-field px-4 text-sm text-ink outline-none transition focus:border-accent"
@@ -92,6 +94,7 @@ export function PlayerFilters({
         ))}
       </select>
       <select
+        suppressHydrationWarning
         value={position}
         onChange={(event) => setPosition(event.target.value)}
         className="h-11 rounded-2xl border border-transparent bg-field px-4 text-sm text-ink outline-none transition focus:border-accent"
@@ -104,6 +107,7 @@ export function PlayerFilters({
         ))}
       </select>
       <select
+        suppressHydrationWarning
         value={status}
         onChange={(event) => setStatus(event.target.value)}
         className="h-11 rounded-2xl border border-transparent bg-field px-4 text-sm text-ink outline-none transition focus:border-accent"
@@ -113,12 +117,14 @@ export function PlayerFilters({
         <option value="retired">Retired</option>
       </select>
       <button
+        suppressHydrationWarning
         type="submit"
         className="h-11 rounded-2xl bg-ink px-5 text-sm font-medium text-white"
       >
         Apply
       </button>
       <button
+        suppressHydrationWarning
         type="button"
         onClick={handleReset}
         className="h-11 rounded-2xl border border-line px-5 text-sm font-medium text-ink"
